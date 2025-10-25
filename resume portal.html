@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Resume Feedback Portal</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #2e7d32;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #388e3c;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 20px;
+    }
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+    }
+    input, textarea, select, button {
+      margin: 10px 0;
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background: #2e7d32;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    footer {
+      background: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Resume Feedback Portal</h1>
+    <p>Submit your resume and get expert feedback</p>
+  </header>
+
+  <nav>
+    <a href="#submit">Submit Resume</a>
+    <a href="#reviewers">Meet Reviewers</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="submit">
+    <h2>Submit Your Resume</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required />
+      <input type="email" placeholder="Email Address" required />
+      <select required>
+        <option value="">Select Experience Level</option>
+        <option value="student">Student</option>
+        <option value="entry">Entry-Level</option>
+        <option value="mid">Mid-Level</option>
+        <option value="senior">Senior</option>
+      </select>
+      <textarea placeholder="What kind of feedback are you looking for?" rows="4"></textarea>
+      <input type="file" accept=".pdf,.doc,.docx" required />
+      <button type="submit">Submit Resume</button>
+    </form>
+  </section>
+
+  <section id="reviewers">
+    <h2>Meet Our Reviewers</h2>
+    <p>Our team includes hiring managers, career coaches, and industry experts ready to help you shine.</p>
+    <ul>
+      <li><strong>Priya Sharma</strong> – Tech Recruiter, 8+ years in hiring for startups</li>
+      <li><strong>Rahul Menon</strong> – Career Coach, specializes in resume storytelling</li>
+      <li><strong>Divya Iyer</strong> – UX Lead, expert in design and accessibility</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: feedback@resumereviewhub.com</p>
+    <p>Phone: +91 98765 43210</p>
+    <p>Location: Coimbatore, Tamil Nadu</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Resume Review Hub</p>
+  </footer>
+
+</body>
+</html>
